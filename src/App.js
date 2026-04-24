@@ -1,3 +1,5 @@
+// All Imports
+
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
@@ -6,6 +8,7 @@ import BookDetail from "./pages/BookDetail";
 import Favorites from "./pages/Favorites";
 import "./App.css";
 
+// Functions
 function App() {
   return (
     <Router>
